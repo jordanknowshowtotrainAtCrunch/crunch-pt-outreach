@@ -113,9 +113,10 @@ a { color: inherit; }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: center; gap: clamp(.75rem, 2.5vw, 2.5rem); }
 .hero-copy { padding-block: 0; }
 .hero-copy .eyebrow { color: var(--text-muted-dark); }
-.hero-title { font-size: clamp(4.5rem, 7.8vw, 7.75rem); }
+.hero-title { font-size: clamp(4.5rem, 7.4vw, 7.5rem); }
 .hero-title em { display: block; color: var(--orange); font-style: normal; }
-.hero-description { max-width: 27rem; margin: clamp(1.2rem, 2.2vw, 2rem) 0 1.5rem; color: var(--text-muted-dark); font-size: clamp(1.02rem, 1.4vw, 1.2rem); }
+.hero-description { max-width: 27rem; margin: clamp(.85rem, 1.15vw, 1.4rem) 0 1rem; color: var(--text-muted-dark); font-size: clamp(1.02rem, 1.4vw, 1.2rem); line-height: 1.45; }
+.hero-description strong { color: var(--paper-light); }
 
 .member-incentive {
   max-width: 29rem;
@@ -134,12 +135,12 @@ a { color: inherit; }
   text-align: start;
 }
 
-.package-prices :is(th, td) { padding: .36rem 0; border-bottom: 1px solid var(--line-dark); }
+.package-prices :is(th, td) { padding: .27rem 0; border-bottom: 1px solid var(--line-dark); }
 .package-prices :is(th, td):not(:first-child) { padding-inline-start: .5rem; text-align: end; }
 .package-prices thead th { color: var(--text-muted-dark); font-size: .8rem; vertical-align: bottom; }
-.incentive-discount { display: block; color: var(--orange); font-weight: 750; }
 .package-prices td { white-space: nowrap; }
 .package-prices tbody td:nth-child(2) { color: var(--orange); font-weight: 800; }
+.per-session-price { display: block; color: var(--text-muted-dark); font-size: .8rem; font-weight: 500; }
 .pricing-note { margin-top: .6rem; color: var(--text-muted-dark); font-size: .8rem; }
 
 .hero-visual {
